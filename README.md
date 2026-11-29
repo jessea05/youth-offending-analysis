@@ -25,9 +25,9 @@ The project explores changes in offending over time, differences between age gro
 
 ## Project Documents
 
-Group Report – Full written analysis, including methodology, findings and R code contributed by group members.
+[Group Report](report/youth-offending-report.pdf) – Full written analysis, including methodology, findings and R code contributed by group members.
 
-Group Presentation – Presentation of the project's key findings and visualisations.
+[Group Presentation](presentation/youth-offending-presentation.pdf) – Presentation of the project's key findings and visualisations.
 
 ## Data Sources
 
